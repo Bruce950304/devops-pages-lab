@@ -13,5 +13,4 @@ DevOps course — Assignment 7: GitHub Pages + auto activity log.
 7. 📝 Committed to demo/flask-debug in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/commit/225aa850905ac6bfe969085bdec987deb4cc40bc)
 8. ❌ Closed PR #4 in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/pull/4)
 9. 📥 Opened PR #4 in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/pull/4)
-10. 📝 Committed to main in [StephenChiang0115/AI-Extention-Project](https://github.com/StephenChiang0115/AI-Extention-Project/commit/95d539841575b5a76190ce929255e4be63abcb67)
 <!--END_SECTION:activity-->
