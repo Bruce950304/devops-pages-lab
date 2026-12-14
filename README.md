@@ -10,7 +10,4 @@ DevOps course — Assignment 7: GitHub Pages + auto activity log.
 4. 🎉 Created a new branch demo/flask-debug in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/tree/demo/flask-debug)
 5. 🗑️ Deleted a branch demo/flask-debug in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel)
 6. 🎉 Created a new branch main in [Bruce950304/dependabot-demo](https://github.com/Bruce950304/dependabot-demo/tree/main)
-7. 📝 Committed to demo/flask-debug in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/commit/225aa850905ac6bfe969085bdec987deb4cc40bc)
-8. ❌ Closed PR #4 in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/pull/4)
-9. 📥 Opened PR #4 in [Bruce950304/a8-otel](https://github.com/Bruce950304/a8-otel/pull/4)
 <!--END_SECTION:activity-->
